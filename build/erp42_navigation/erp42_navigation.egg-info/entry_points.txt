@@ -1,0 +1,5 @@
+[console_scripts]
+csv_any_marker = erp42_navigation.csv_any_marker_node:main
+csv_map_marker = erp42_navigation.csv_map_marker_node:main
+osm_map_marker = erp42_navigation.osm_map_marker_node:main
+path_from_osm = erp42_navigation.path_from_osm_node:main

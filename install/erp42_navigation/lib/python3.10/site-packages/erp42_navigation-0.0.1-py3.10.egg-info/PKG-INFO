@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: erp42_navigation
+Version: 0.0.1
+Summary: ERP42 navigation: OSM/C SV map visualizer and launch files
+Maintainer: soo
+Maintainer-email: kimsoo04172@gmail.com
+License: MIT
+Requires-Dist: setuptools
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

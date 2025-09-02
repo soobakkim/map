@@ -1,0 +1,34 @@
+[0.280s] Invoking command in '/home/soo/map_ws/src/erp42_navigation': PYTHONPATH=/home/soo/map_ws/build/erp42_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soo/map_ws/install/erp42_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/erp42_navigation build --build-base /home/soo/map_ws/build/erp42_navigation/build install --record /home/soo/map_ws/build/erp42_navigation/install.log --single-version-externally-managed install_data
+[0.395s] running egg_info
+[0.400s] writing ../../build/erp42_navigation/erp42_navigation.egg-info/PKG-INFO
+[0.400s] writing dependency_links to ../../build/erp42_navigation/erp42_navigation.egg-info/dependency_links.txt
+[0.400s] writing entry points to ../../build/erp42_navigation/erp42_navigation.egg-info/entry_points.txt
+[0.400s] writing requirements to ../../build/erp42_navigation/erp42_navigation.egg-info/requires.txt
+[0.400s] writing top-level names to ../../build/erp42_navigation/erp42_navigation.egg-info/top_level.txt
+[0.403s] /usr/lib/python3/dist-packages/pbr/git.py:28: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[0.403s]   import pkg_resources
+[0.450s] reading manifest file '../../build/erp42_navigation/erp42_navigation.egg-info/SOURCES.txt'
+[0.451s] writing manifest file '../../build/erp42_navigation/erp42_navigation.egg-info/SOURCES.txt'
+[0.451s] running build
+[0.451s] running build_py
+[0.451s] copying erp42_navigation/__init__.py -> /home/soo/map_ws/build/erp42_navigation/build/lib/erp42_navigation
+[0.451s] copying erp42_navigation/osm_map_marker_node.py -> /home/soo/map_ws/build/erp42_navigation/build/lib/erp42_navigation
+[0.451s] running install
+[0.453s] running install_lib
+[0.461s] copying /home/soo/map_ws/build/erp42_navigation/build/lib/erp42_navigation/osm_map_marker_node.py -> /home/soo/map_ws/install/erp42_navigation/lib/python3.10/site-packages/erp42_navigation
+[0.461s] byte-compiling /home/soo/map_ws/install/erp42_navigation/lib/python3.10/site-packages/erp42_navigation/osm_map_marker_node.py to osm_map_marker_node.cpython-310.pyc
+[0.461s] running install_data
+[0.461s] copying resource/erp42_navigation -> /home/soo/map_ws/install/erp42_navigation/share/ament_index/resource_index/packages
+[0.461s] copying package.xml -> /home/soo/map_ws/install/erp42_navigation/share/erp42_navigation
+[0.461s] copying launch/erp42_stack.launch.py -> /home/soo/map_ws/install/erp42_navigation/share/erp42_navigation/launch
+[0.461s] copying maps/mymap.osm -> /home/soo/map_ws/install/erp42_navigation/share/erp42_navigation/maps
+[0.468s] copying config/ekf.yaml -> /home/soo/map_ws/install/erp42_navigation/share/erp42_navigation/config
+[0.468s] running install_egg_info
+[0.475s] removing '/home/soo/map_ws/install/erp42_navigation/lib/python3.10/site-packages/erp42_navigation-0.0.1-py3.10.egg-info' (and everything under it)
+[0.475s] Copying ../../build/erp42_navigation/erp42_navigation.egg-info to /home/soo/map_ws/install/erp42_navigation/lib/python3.10/site-packages/erp42_navigation-0.0.1-py3.10.egg-info
+[0.475s] running install_scripts
+[0.487s] Installing csv_any_marker script to /home/soo/map_ws/install/erp42_navigation/lib/erp42_navigation
+[0.487s] Installing csv_map_marker script to /home/soo/map_ws/install/erp42_navigation/lib/erp42_navigation
+[0.487s] Installing osm_map_marker script to /home/soo/map_ws/install/erp42_navigation/lib/erp42_navigation
+[0.487s] writing list of installed files to '/home/soo/map_ws/build/erp42_navigation/install.log'
+[0.502s] Invoked command in '/home/soo/map_ws/src/erp42_navigation' returned '0': PYTHONPATH=/home/soo/map_ws/build/erp42_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soo/map_ws/install/erp42_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/erp42_navigation build --build-base /home/soo/map_ws/build/erp42_navigation/build install --record /home/soo/map_ws/build/erp42_navigation/install.log --single-version-externally-managed install_data
